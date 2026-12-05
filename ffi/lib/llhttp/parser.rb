@@ -84,7 +84,7 @@ module LLHttp
     # [public] Parse the given data.
     #
     def parse(data)
-      errno = LLHttp.llhttp_execute(@pointer, data, data.length)
+      errno = LLHttp.llhttp_execute(@pointer, data, data.bytesize)
       raise build_error(errno) if errno > 0
     end
     alias_method :<<, :parse
