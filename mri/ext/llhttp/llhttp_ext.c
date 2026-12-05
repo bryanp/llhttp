@@ -28,14 +28,12 @@ typedef struct {
   ID on_header_value_complete;
 } rb_llhttp_parser_data;
 
-// Mark the cached delegate so GC keeps it alive. `rb_gc_mark` also pins the
-// object, which is required here: the delegate `VALUE` is cached in the C
-// struct, so if compaction moved it the cached copy would dangle.
 static void rb_llhttp_mark(void *data) {
   llhttp_t *parser = data;
   rb_llhttp_parser_data *parserData = (rb_llhttp_parser_data*) parser->data;
 
-  // `parserData` is `0` between allocation and initialization.
+  // If `parserData` is not `0`, mark the delegate so it is pinned. The delegate
+  // is cached in `parserData`, which would be left dangling if compaction moved it.
   //
   if (parserData != 0) {
     rb_gc_mark(parserData->delegate);
