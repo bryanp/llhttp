@@ -212,6 +212,8 @@ VALUE rb_llhttp_parse(VALUE self, VALUE data) {
 
   parser = rb_llhttp_get(self);
 
+  Check_Type(data, T_STRING);
+
   enum llhttp_errno err = llhttp_execute(parser, RSTRING_PTR(data), RSTRING_LEN(data));
 
   if (err != HPE_OK) {
