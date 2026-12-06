@@ -1,3 +1,11 @@
+## [v0.6.3](https://github.com/bryanp/llhttp/releases/tag/2026-12-05)
+
+*released on 2026-12-05*
+
+  * `fix` [#46](https://github.com/bryanp/llhttp/pull/46) Load the native extension from the load path ([Annih](https://github.com/Annih))
+  * `fix` [#45](https://github.com/bryanp/llhttp/pull/45) Raise TypeError when parsing data that is not a string ([bryanp](https://github.com/bryanp))
+  * `fix` [#40](https://github.com/bryanp/llhttp/pull/40) Mark the delegate so the parser survives GC compaction ([benubois](https://github.com/benubois))
+
 ## [v0.6.2](https://github.com/bryanp/llhttp/releases/tag/2026-06-28)
 
 *released on 2026-06-28*
