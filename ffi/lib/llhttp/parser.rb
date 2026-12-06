@@ -84,6 +84,8 @@ module LLHttp
     # [public] Parse the given data.
     #
     def parse(data)
+      raise TypeError, "wrong argument type #{data.class} (expected String)" unless data.is_a?(String)
+
       errno = LLHttp.llhttp_execute(@pointer, data, data.bytesize)
       raise build_error(errno) if errno > 0
     end
