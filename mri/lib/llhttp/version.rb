@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 module LLHttp
-  VERSION = "0.6.2"
+  VERSION = "0.6.3"
 
   # [public] LLHttp's current version.
   #

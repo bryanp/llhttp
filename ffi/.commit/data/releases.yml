@@ -1,4 +1,29 @@
 ---
+- version: v0.5.2
+  date: "2026-12-05"
+  link: https://github.com/bryanp/llhttp/releases/tag/2026-12-05
+  changes:
+    - id: 45
+      type: fix
+      summary: Raise TypeError when parsing data that is not a string
+      link: https://github.com/bryanp/llhttp/pull/45
+      author:
+        username: bryanp
+        link: https://github.com/bryanp
+    - id: 43
+      type: fix
+      summary: Fix truncation of multibyte input
+      link: https://github.com/bryanp/llhttp/pull/43
+      author:
+        username: bryanp
+        link: https://github.com/bryanp
+    - id: 39
+      type: fix
+      summary: Retain callback procs for the lifetime of the parser
+      link: https://github.com/bryanp/llhttp/pull/39
+      author:
+        username: sferik
+        link: https://github.com/sferik
 - version: v0.5.1
   date: "2025-03-11"
   link: https://github.com/bryanp/llhttp/releases/tag/2025-03-11

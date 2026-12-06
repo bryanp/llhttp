@@ -1,4 +1,29 @@
 ---
+- version: v0.6.3
+  date: "2026-12-05"
+  link: https://github.com/bryanp/llhttp/releases/tag/2026-12-05
+  changes:
+    - id: 46
+      type: fix
+      summary: Load the native extension from the load path
+      link: https://github.com/bryanp/llhttp/pull/46
+      author:
+        username: Annih
+        link: https://github.com/Annih
+    - id: 45
+      type: fix
+      summary: Raise TypeError when parsing data that is not a string
+      link: https://github.com/bryanp/llhttp/pull/45
+      author:
+        username: bryanp
+        link: https://github.com/bryanp
+    - id: 40
+      type: fix
+      summary: Mark the delegate so the parser survives GC compaction
+      link: https://github.com/bryanp/llhttp/pull/40
+      author:
+        username: benubois
+        link: https://github.com/benubois
 - version: v0.6.2
   date: "2026-06-28"
   link: https://github.com/bryanp/llhttp/releases/tag/2026-06-28
